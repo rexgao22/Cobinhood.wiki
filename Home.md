@@ -3,3 +3,4 @@ Welcome to the Cobinhood wiki!
 Cobinhood live
 * [MVP List](https://github.com/rexgao22/Cobinhood/wiki/MVP-List)
 * [State Shape](https://github.com/rexgao22/Cobinhood/wiki/Sample-state)
+* [Schema](https://github.com/rexgao22/Cobinhood/wiki/Schema)
