@@ -63,10 +63,6 @@
       }
      }
   },
-  ui: {
-    loading: true/false,
-    modal: true/false
-  },
   session: {
     user: {
       id: 1,
