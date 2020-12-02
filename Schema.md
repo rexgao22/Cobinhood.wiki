@@ -12,7 +12,7 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
-## `assets`
+## `asset`
 | column name      | data type | details                   |
 |------------------|-----------|---------------------------|
 | `id`             | integer   | not null, primary key     |
@@ -26,7 +26,7 @@
 * index on `company_name, unique: true`
 * index on `ticker_symbol, unique: true`
 
-## holdings
+## holding
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
