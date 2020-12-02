@@ -8,7 +8,7 @@
           companyName: "Netflix",
           Price: 503.97,
           percentChange: 2.77,
-          ownerId: 3
+          holdingId: 3
       },
       2: {
           id: 2,
@@ -16,7 +16,7 @@
           companyName: "AMD",
           Price: 92.60,
           percentChange: 0.06,
-          ownerId: 1
+          holdingId: 1
       },
       3: {
           id: 3,
@@ -24,38 +24,48 @@
           companyName: "Boeing",
           Price: 217.00,
           percentChange: 3.06,
-          ownerId: 3
+          holidngId: 3
       }
     },
     ownedAssets: {
-       12: {
+       2: {
            id: 12,
            tickerSymbol: "AAPL",
            companyName: "Apple",
            Price: 123.00,
            percentChange: 3.29,
-           ownerId: 3,
+           holdingId: 2,
            quantity: 10
       },
-        6: {
+        4: {
            id: 6,
            tickerSymbol: "TLSA",
            companyName: "Tesla",
            Price: 582.32,
            percentChange: 2.58,
-           ownerId: 3,
+           holding: 4,
            quantity: 7
       }  
     },
+   users: {
+      1: {
+        id: 1,
+        username: "Rex",       
+      }
+    }
     news: {
       {
         highline: "CDC panel says health",
         source: "CNBC",
         datetime: "120120"
         url:"CNBC.com"
-        img: "http:\\..." (img_url)
+        imgUrl: "http:\\..." (img_url)
       }
     }
+  },
+  ui: {
+    loading: true/false,
+    modal: true/false
   },
   session: {
     user: {
