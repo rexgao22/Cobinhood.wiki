@@ -3,7 +3,7 @@
   entities: {
      watchedAssets: {
       1: {
-          id: 1,
+          id: 52,
           tickerSymbol: "NFLX",
           companyName: "Netflix",
           Price: 503.97,
@@ -11,7 +11,7 @@
           holdingId: 3
       },
       2: {
-          id: 2,
+          id: 53,
           tickerSymbol: "AMD",
           companyName: "AMD",
           Price: 92.60,
@@ -19,7 +19,7 @@
           holdingId: 1
       },
       3: {
-          id: 3,
+          id: 35,
           tickerSymbol: "BA",
           companyName: "Boeing",
           Price: 217.00,
