@@ -52,22 +52,24 @@
         highline: "CDC panel says health",
         source: "CNBC",
         datetime: "120120"
+        url:"CNBC.com"
+        img: "http:\\..." (img_url)
       }
     }
   },
   session: {
     user: {
       id: 1,
-      username: "jfrag1",
-      buyingPower: 1000000
+      username: "Rex",
+      buyingPower: 99999
     }
   },
   errors: {
     session: [
-      "Incorrect username or password",
-      "Password is too short"
+              "Incorrect username or password",
+              "Password is too short"
     ],
-    purchase: ["You don't have enough buying power for that"]
+    users: ["not enough buying power"]
   }
 }
 ```
