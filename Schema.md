@@ -26,17 +26,17 @@
 * index on `company_name, unique: true`
 * index on `ticker_symbol, unique: true`
 
-## holding
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, indexed, foreign key |
-| asset_id    | integer   | not null, indexed, foreign key |
-| amount      | integer   | not null                       |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+## `holding`
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `asset_id`    | integer   | not null, indexed, foreign key |
+| `amount`      | integer   | not null                       |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
 * index on `user_id, unique: true`
 * index on `asset_id, unique: true`
 * index on `[:user_id, :asset_id], unique: true`
-* if holding amount 0 indicates the asset is being watched, not owned
+* if holding amount `0` indicates the asset is being watched, not owned
