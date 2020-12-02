@@ -47,12 +47,6 @@
            quantity: 7
       }  
     },
-     users: {
-      1: {
-        id: 1,
-        username: "Rex",       
-      }
-     }
      news: {
       {
         highline: "CDC panel says health",
