@@ -43,7 +43,7 @@
            companyName: "Tesla",
            Price: 582.32,
            percentChange: 2.58,
-           holding: 4,
+           holdingId: 4,
            quantity: 7
       }  
     },
