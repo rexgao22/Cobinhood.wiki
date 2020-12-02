@@ -47,13 +47,13 @@
            quantity: 7
       }  
     },
-   users: {
+     users: {
       1: {
         id: 1,
         username: "Rex",       
       }
-    }
-    news: {
+     }
+     news: {
       {
         highline: "CDC panel says health",
         source: "CNBC",
@@ -61,7 +61,7 @@
         url:"CNBC.com"
         imgUrl: "http:\\..." (img_url)
       }
-    }
+     }
   },
   ui: {
     loading: true/false,
