@@ -49,11 +49,9 @@
     },
     news: {
       {
-        highline: "...",
-        source: "NYTimes",
-        url: "nytimes.com",
-        image: "image_url",
-        datetime: "123455"
+        highline: "CDC panel says health",
+        source: "CNBC",
+        datetime: "120120"
       }
     }
   },
