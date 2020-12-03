@@ -1,1 +1,17 @@
-frontend routes
+* /
+  * HomePage
+* /login
+  * SessionForm
+* /signup
+  * SessionForm
+* /portfolio
+  * ProfValueGraph
+  * Sidebar
+    * Holdings
+    * WatchList
+  * News
+* /assets/:assetId
+  * AssetView
+    * AssetInfo
+    * AssetGrao
+    * AssetTradingFrom
