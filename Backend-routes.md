@@ -11,7 +11,7 @@
 ## `assets`
 * `GET /api/assets/search/:searchBar`- returns assets from search bar query
 * `GET /api/assets/:tickerSymbol` - returns an asset from ticker symbol
-## `holdings`
+## `holding`
 * `POST /api/holdings` - user purchase/watch an asset
 * `PATCH /api/holdings/:id` - user purchase/sell an watched/owned asset
 * `DELETE /api/holdings/:id` - unwatch an asset
