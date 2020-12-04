@@ -59,9 +59,7 @@
   },
   session: {
     user: {
-      id: 1,
-      username: "Rex",
-      buyingPower: 99999
+      id: 1
     }
   },
   errors: {
