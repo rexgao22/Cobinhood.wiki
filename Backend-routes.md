@@ -9,6 +9,7 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 ## `assets`
+* `GET /api/assets` -show all the assets in the user side bar
 * `GET /api/assets/search/:searchBar`- returns assets from search bar query
 * `GET /api/assets/:tickerSymbol` - returns an asset from ticker symbol
 ## `holdings`
