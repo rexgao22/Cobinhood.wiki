@@ -2,21 +2,21 @@
 {
   entities: {
      watchedAssets: {
-      2: {
+      "NFLX": {
           id: 2,
           tickerSymbol: "NFLX",
           companyName: "Netflix",
           Price: 503.97,
           percentChange: 2.77,
       },
-      13: {
+      "AMD": {
           id: 13,
           tickerSymbol: "AMD",
           companyName: "AMD",
           Price: 92.60,
           percentChange: 0.06,
       },
-      35: {
+      "BA": {
           id: 35,
           tickerSymbol: "BA",
           companyName: "Boeing",
@@ -25,7 +25,7 @@
       }
     },
     ownedAssets: {
-       6: {
+       "AAPL": {
            id: 6,
            tickerSymbol: "AAPL",
            companyName: "Apple",
@@ -33,7 +33,7 @@
            percentChange: 3.29,
            quantity: 10
       },
-        12: {
+        "TLSA": {
            id: 12,
            tickerSymbol: "TLSA",
            companyName: "Tesla",
